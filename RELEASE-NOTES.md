@@ -1,8 +1,6 @@
 # Twelve O’Clock v1.0 — Public Release
 
-[Play in your browser](https://raw.githack.com/salmanoo0/twelve-oclock/main/index.html) · [Report a bug](https://github.com/salmanoo0/twelve-oclock/issues/new)
-
-If the preview shows a notice, choose **Open the page**.
+[Play in your browser](https://salmanoo0.github.io/twelve-oclock/) · [Report a bug](https://github.com/salmanoo0/twelve-oclock/issues/new)
 
 Start with a bicycle and $0. Keep the front wheel up to earn your next ride. Can you make it down the villa street in one wheelie?
 
