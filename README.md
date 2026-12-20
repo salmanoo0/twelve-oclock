@@ -1,14 +1,12 @@
-[![Twelve O’Clock — How long can you hold it?](./banner.svg)](https://raw.githack.com/salmanoo0/twelve-oclock/main/index.html)
+[![Twelve O’Clock — How long can you hold it?](./banner.svg)](https://salmanoo0.github.io/twelve-oclock/)
 
-[![Play in browser](https://img.shields.io/badge/PLAY_IN_BROWSER-EEFF47?style=for-the-badge)](https://raw.githack.com/salmanoo0/twelve-oclock/main/index.html) ![19 rides](https://img.shields.io/badge/19_RIDES-24213D?style=for-the-badge) ![Up to 8 players](https://img.shields.io/badge/UP_TO_8_PLAYERS-24213D?style=for-the-badge) [![MIT code](https://img.shields.io/badge/CODE-MIT-AD4676?style=for-the-badge)](./LICENSE)
+[![Play in browser](https://img.shields.io/badge/PLAY_IN_BROWSER-EEFF47?style=for-the-badge)](https://salmanoo0.github.io/twelve-oclock/) ![19 rides](https://img.shields.io/badge/19_RIDES-24213D?style=for-the-badge) ![Up to 8 players](https://img.shields.io/badge/UP_TO_8_PLAYERS-24213D?style=for-the-badge) [![MIT code](https://img.shields.io/badge/CODE-MIT-AD4676?style=for-the-badge)](./LICENSE)
 
 # Twelve O'Clock
 
 A free 3D wheelie game for desktop and mobile. Chase a new record, outrun the police or open a room for friends. No install or account needed.
 
-**[▶ Play it here](https://raw.githack.com/salmanoo0/twelve-oclock/main/index.html)** · [Controls](#controls) · [v1.0 notes](./RELEASE-NOTES.md) · [Report a bug](https://github.com/salmanoo0/twelve-oclock/issues/new)
-
-If raw.githack.com shows an external content notice, select **Open the page** to start the game.
+**[▶ Play it here](https://salmanoo0.github.io/twelve-oclock/)** · [Controls](#controls) · [v1.0 notes](./RELEASE-NOTES.md) · [Report a bug](https://github.com/salmanoo0/twelve-oclock/issues/new)
 
 ![Wheelies, police chases, sand dunes and crashes](./play.gif)
 
