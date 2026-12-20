@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Twelve O’Clock — How long can you hold it?">
+<defs>
+<linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#101221"/><stop offset=".55" stop-color="#232444"/><stop offset="1" stop-color="#ad4676"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffea87"/><stop offset="1" stop-color="#ff4852"/></linearGradient>
+<g id="wheel" fill="none"><circle r="55" stroke="#101221" stroke-width="16"/><circle r="45" stroke="#eeff47" stroke-width="3"/><path d="M-44 0H44M0-44V44M-31-31L31 31M-31 31L31-31" stroke="#101221" stroke-width="4"/><circle r="10" fill="#101221"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V330H0z"/>
+<circle cx="943" cy="174" r="149" fill="url(#sun)"/>
+<path fill="#24213d" d="M610 295l100-65 52 10 64-33 80 43 146-30 70-51 78 24v137H610z"/>
+<path fill="#101221" d="M0 304l1200-30v56H0z"/>
+<path stroke="#eeff47" stroke-width="5" d="M0 322l700-18m12 0h45m-67-35h128m-74-16h56"/>
+<g transform="translate(870 226) rotate(-48)">
+<use href="#wheel"/><use href="#wheel" x="195"/>
+<g fill="none" stroke="#101221" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="13" d="M0 0L82-7 58-75 148-86 195 0M148-86l-10-28h-24M12-91l61 18"/>
+<path stroke="#eeff47" stroke-width="6" d="M166-52l25 46"/>
+<path fill="#eeff47" stroke-width="8" d="M57-70l96-22-39 81-32 7z"/>
+<path stroke-width="9" d="M86-57l46-18-5 14-33 15m-1 14 25-11"/>
+<path stroke-width="23" d="M83-18l21-40-54-29"/>
+<path stroke-width="35" d="M51-94l15-42"/>
+<path stroke-width="13" d="M63-138l21 28 36-6"/>
+<path fill="#101221" stroke-width="6" d="M51-153q-8-36 23-36 22 0 22 21l-5 19-23 2z"/>
+<path stroke="#eeff47" stroke-width="6" d="M76-172h24"/>
+<path stroke="white" stroke-width="5" d="M43-112l25 8"/>
+</g></g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" fill="white">
+<text x="60" y="69" fill="#eeff47" font-size="21" letter-spacing="6">3D WHEELIE SIMULATOR</text>
+<text x="68" y="198" transform="skewX(-9)" font-size="96" textLength="680" lengthAdjust="spacingAndGlyphs" letter-spacing="-5">TWELVE <tspan fill="#eeff47">O’CLOCK</tspan></text>
+<text x="58" y="260" font-size="28" letter-spacing="2">HOW LONG CAN YOU HOLD IT?</text></g></svg>
