@@ -2,16 +2,18 @@
 
 A free 3D wheelie game that runs in your browser. No download, no account.
 
-**[▶ Play it here](PLAY_LINK)** (computer or phone)
+**[▶ Play it here](https://raw.githack.com/salmanoo0/twelve-oclock/main/index.html)** (computer or phone)
 
-![Wheelies, police chases, sand dunes and crashes](docs/play.gif)
+If raw.githack.com shows an external content notice, select **Open the page** to start the game.
+
+![Wheelies, police chases, sand dunes and crashes](./play.gif)
 
 You start with a bicycle and $0. Ride on your back wheel to earn cash, then buy something faster.
 
 | | |
 |---|---|
-| ![Villa street at night](docs/villas.jpg) | ![Police chase](docs/cops.jpg) |
-| ![Desert jump](docs/dunes.jpg) | ![Menu](docs/menu.jpg) |
+| ![Villa street at night](./villas.jpg) | ![Police chase](./cops.jpg) |
+| ![Desert jump](./dunes.jpg) | ![Menu](./menu.jpg) |
 
 ## What's in it
 
